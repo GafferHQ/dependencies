@@ -217,6 +217,11 @@ def __loadConfigs( variables, variants ) :
 		environment.setdefault( "CMAKE_BUILD_TYPE", "Release" )
 		if sys.platform == "darwin" :
 			environment.setdefault( "MACOSX_DEPLOYMENT_TARGET", "{macosDeploymentTarget}" )
+		elif sys.platform == "win32" :
+			environment.setdefault( "CMAKE_GENERATOR", "Ninja" )
+			environment.setdefault( "CC", "cl" )
+			environment.setdefault( "CXX", "cl" )
+			environment.setdefault( "CXXFLAGS", "-Zc:inline -DBOOST_ALL_NO_LIB -utf-8" )
 
 		if config.get( "enabled", True ) :
 			configs[project] = config
