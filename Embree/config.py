@@ -32,7 +32,7 @@
 			" -D EMBREE_NO_SPLASH=ON"
 			" -D EMBREE_TASKING_SYSTEM=TBB"
 			" ..",
-		"cd gafferBuild && make install -j {jobs} VERBOSE=1",
+		"cd gafferBuild && cmake --build . --target install --parallel {jobs} --verbose",
 
 	],
 

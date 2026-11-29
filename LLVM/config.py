@@ -34,7 +34,7 @@
 			" -DCLANG_ENABLE_ARCMT=OFF"
 			" -DLLVM_TARGETS_TO_BUILD={buildTargets}"
 			" ..",
-		"cd build && make install -j {jobs}"
+		"cd build && cmake --build . --target install --parallel {jobs}",
 
 	],
 

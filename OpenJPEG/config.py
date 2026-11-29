@@ -21,7 +21,7 @@
 			# puts the libraries in `lib64`. Coax them back.
 			" -D CMAKE_INSTALL_LIBDIR={buildDir}/lib"
 			" ..",
-		"cd build && make install -j {jobs} VERBOSE=1",
+		"cd build && cmake --build . --target install --parallel {jobs} --verbose",
 
 	],
 

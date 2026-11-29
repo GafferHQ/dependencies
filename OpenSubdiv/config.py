@@ -29,7 +29,7 @@
 			" .."
 		,
 
-		"cd build && make VERBOSE=1 -j {jobs} && make install",
+		"cd build && cmake --build . --target install --parallel {jobs} --verbose",
 
 	],
 

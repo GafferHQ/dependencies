@@ -39,7 +39,7 @@
 			" -D MZ_FORCE_FETCH_LIBS=OFF"
 			" -D CMAKE_POSITION_INDEPENDENT_CODE=ON"
 			" ..",
-		"cd build && make -j {jobs} && make install",
+		"cd build && cmake --build . --target install --parallel {jobs}",
 
 	],
 

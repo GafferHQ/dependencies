@@ -45,7 +45,7 @@
 			" -D Python3_FIND_STRATEGY=LOCATION"
 			" {extraArguments}"
 			" ..",
-		"cd gafferBuild && make install -j {jobs} VERBOSE=1",
+		"cd gafferBuild && cmake --build . --target install --parallel {jobs} --verbose",
 		"{extraCommands}",
 
 	],

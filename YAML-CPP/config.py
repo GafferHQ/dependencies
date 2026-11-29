@@ -23,7 +23,7 @@
 			" -D YAML_CPP_BUILD_TESTS=OFF"
 			" -D YAML_CPP_BUILD_CONTRIB=OFF"
 			" ..",
-		"cd build && make -j {jobs} && make install",
+		"cd build && cmake --build . --target install --parallel {jobs}",
 
 	],
 

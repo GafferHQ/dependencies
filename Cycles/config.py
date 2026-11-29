@@ -44,7 +44,7 @@
 			" -D CMAKE_POSITION_INDEPENDENT_CODE=ON"
 			" -D WITH_CYCLES_USD=OFF"
 			" ..",
-		"cd build && make install -j {jobs} VERBOSE=1",
+		"cd build && cmake --build . --target install --parallel {jobs} --verbose",
 
 		"mkdir -p {buildDir}/cycles/include",
 		"cd src && find . -name '*.h' | cpio -pdm {buildDir}/cycles/include",

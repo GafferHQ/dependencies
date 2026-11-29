@@ -41,7 +41,7 @@
 			" .."
 		,
 
-		"cd build && make VERBOSE=1 -j {jobs} && make install",
+		"cd build && cmake --build . --target install --parallel {jobs} --verbose",
 
 		# Cortex builds made with OpenVDB 12 and above require nanobind-static.
 		# If/when more projects require Nanobind, we may want to consider building

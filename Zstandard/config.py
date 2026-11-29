@@ -23,7 +23,7 @@
 			" -D ZSTD_BUILD_TESTS=OFF"
 			" ../build/cmake",
 
-		"cd gafferBuild && make -j {jobs} && make install",
+		"cd gafferBuild && cmake --build . --target install --parallel {jobs}",
 
 	],
 
