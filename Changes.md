@@ -1,7 +1,7 @@
 12.x.x (relative to 12.0.0a4)
 ------
 
-
+- Build : `CMAKE_BUILD_TYPE` now defaults to "Release" for all projects.
 
 12.0.0a4 (relative to 12.0.0a3)
 --------

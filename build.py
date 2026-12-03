@@ -212,8 +212,11 @@ def __loadConfigs( variables, variants ) :
 		__applyConfigOverrides( config, { "darwin": "platform:macos", "win32": "platform:windows" }.get( sys.platform, "platform:linux" ) )
 		if "extraDependencies" in config :
 			config.setdefault( "dependencies", [] ).extend( config["extraDependencies"] )
+
+		environment = config.setdefault( "environment", {} )
+		environment.setdefault( "CMAKE_BUILD_TYPE", "Release" )
 		if sys.platform == "darwin" :
-			config.setdefault( "environment", {} ).setdefault( "MACOSX_DEPLOYMENT_TARGET", "{macosDeploymentTarget}" )
+			environment.setdefault( "MACOSX_DEPLOYMENT_TARGET", "{macosDeploymentTarget}" )
 
 		if config.get( "enabled", True ) :
 			configs[project] = config
