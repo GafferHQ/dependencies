@@ -2,7 +2,7 @@
 
 	"downloads" : [
 
-		"https://github.com/AcademySoftwareFoundation/OpenImageIO/releases/download/v3.2.2.0/OpenImageIO-3.2.2.0.tar.gz",
+		"https://github.com/AcademySoftwareFoundation/OpenImageIO/releases/download/v3.2.3.0/OpenImageIO-3.2.3.0.tar.gz",
 
 	],
 

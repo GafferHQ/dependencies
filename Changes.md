@@ -2,6 +2,7 @@
 ------
 
 - Build : `CMAKE_BUILD_TYPE` now defaults to "Release" for all projects.
+- OpenImageIO : Updated to version 3.2.3.0.
 
 12.0.0a4 (relative to 12.0.0a3)
 --------
