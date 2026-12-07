@@ -23,7 +23,6 @@
 			" -DCMAKE_INSTALL_PREFIX={buildDir}"
 			" -DGCC_INSTALL_PREFIX={compilerRoot}"
 			" -DUSE_DEPRECATED_GCC_INSTALL_PREFIX=ON"
-			" -DCMAKE_BUILD_TYPE=Release"
 			" -DLLVM_ENABLE_RTTI=ON"
 			" -DLLVM_ENABLE_LIBXML2=OFF"
 			" -DLLVM_ENABLE_ZSTD=OFF"
@@ -34,7 +33,7 @@
 			" -DCLANG_ENABLE_ARCMT=OFF"
 			" -DLLVM_TARGETS_TO_BUILD={buildTargets}"
 			" ..",
-		"cd build && make install -j {jobs}"
+		"cd build && cmake --build . --target install --parallel {jobs}",
 
 	],
 

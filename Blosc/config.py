@@ -16,8 +16,8 @@
 
 		"cmake -DCMAKE_INSTALL_PREFIX={buildDir} -DPREFER_EXTERNAL_ZLIB=ON -DCMAKE_PREFIX_PATH={buildDir} .",
 		# Note : Blosc does not declare its build dependencies
-		# correctly, so we cannot do a parallel build with `-j`.
-		"make install VERBOSE=1",
+		# correctly, so we cannot do a parallel build.
+		"cmake --build . --target install --verbose",
 
 	],
 

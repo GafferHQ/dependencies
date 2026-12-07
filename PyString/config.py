@@ -19,7 +19,7 @@
 			" -D CMAKE_INSTALL_LIBDIR={buildDir}/lib"
 			" -D BUILD_SHARED_LIBS=ON"
 			" ..",
-		"cd build && make -j {jobs} && make install",
+		"cd build && cmake --build . --target install --parallel {jobs}",
 		"mkdir -p {buildDir}/include/pystring && cp pystring.h {buildDir}/include/pystring",
 
 	],

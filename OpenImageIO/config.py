@@ -44,7 +44,7 @@
 			# we've never packaged it anyway.
 			" -D USE_QT=NO"
 			" ..",
-		"cd gafferBuild && make install -j {jobs} VERBOSE=1",
+		"cd gafferBuild && cmake --build . --target install --parallel {jobs} --verbose",
 		"{extraCommands}",
 
 	],

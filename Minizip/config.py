@@ -17,7 +17,6 @@
 			" cmake"
 			" -D CMAKE_INSTALL_PREFIX={buildDir}"
 			" -D CMAKE_INSTALL_LIBDIR={buildDir}/lib"
-			" -D CMAKE_BUILD_TYPE=Release"
 			" -D BUILD_SHARED_LIBS=OFF"
 			# Arguments taken from OpenColorIO's
 			# `share/cmake/modules/Findminizip-ng.cmake`.
@@ -39,7 +38,7 @@
 			" -D MZ_FORCE_FETCH_LIBS=OFF"
 			" -D CMAKE_POSITION_INDEPENDENT_CODE=ON"
 			" ..",
-		"cd build && make -j {jobs} && make install",
+		"cd build && cmake --build . --target install --parallel {jobs}",
 
 	],
 

@@ -34,7 +34,7 @@
 			" -D MATERIALX_PYTHON_EXECUTABLE={buildDir}/bin/python"
 			" ..",
 
-		"cd build && make clean && make VERBOSE=1 -j {jobs} && make install",
+		"cd build && cmake --build . --clean-first --target install --parallel {jobs} --verbose",
 
 	],
 

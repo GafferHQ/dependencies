@@ -54,7 +54,7 @@ jobs:
             jobs: 4
             containerImage:
             # Something simple to start. When ready, the projects below should be included in the first job.
-            partOneProjects: --projects GafferResources
+            partOneProjects: --projects TBB ZLib Blosc CMark LibJPEG-Turbo LibPNG OpenJPEG Expat YAML-CPP Minizip PugiXML Fmt OpenSubdiv
             # partOneProjects: --projects LibFFI TBB Python ZLib Boost Imath OpenEXR HDF5 Alembic BitstreamVera Blosc CMark PyBind11 LibJPEG-Turbo LibTIFF LibPNG OpenJPEG Expat YAML-CPP PyString Minizip OpenColorIO LibRaw PugiXML Fmt LibWebP FreeType OpenImageIO LLVM OpenShadingLanguage GLEW OpenVDB OpenSubdiv PyOpenGL Qt PySide
             partTwoProjects: --projects GafferResources  # Just verify this second job works for now.
 

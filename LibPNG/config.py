@@ -26,7 +26,7 @@
 			" -D PNG_FRAMEWORK=OFF"
 			" -D CMAKE_POSITION_INDEPENDENT_CODE=ON"
 			" ..",
-		"cd build && make -j {jobs} && make install",
+		"cd build && cmake --build . --target install --parallel {jobs}",
 
 	],
 

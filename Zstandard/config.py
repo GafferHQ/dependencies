@@ -18,12 +18,11 @@
 			" -D CMAKE_CXX_STANDARD={c++Standard}"
 			" -D CMAKE_INSTALL_PREFIX={buildDir}"
 			" -D CMAKE_INSTALL_LIBDIR={buildDir}/lib"
-			" -D CMAKE_BUILD_TYPE=Release"
 			" -D ZSTD_BUILD_PROGRAMS=OFF"
 			" -D ZSTD_BUILD_TESTS=OFF"
 			" ../build/cmake",
 
-		"cd gafferBuild && make -j {jobs} && make install",
+		"cd gafferBuild && cmake --build . --target install --parallel {jobs}",
 
 	],
 

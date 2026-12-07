@@ -32,7 +32,6 @@
 			" cmake"
 			" -D CMAKE_INSTALL_PREFIX={buildDir}/cycles"
 			" -D CMAKE_PREFIX_PATH={buildDir}"
-			" -D CMAKE_BUILD_TYPE=Release"
 			" -D WITH_LIBS_PRECOMPILED=OFF"
 			" -D WITH_CYCLES_OPENIMAGEDENOISE=OFF"
 			" -D WITH_CYCLES_PATH_GUIDING=ON"
@@ -44,7 +43,7 @@
 			" -D CMAKE_POSITION_INDEPENDENT_CODE=ON"
 			" -D WITH_CYCLES_USD=OFF"
 			" ..",
-		"cd build && make install -j {jobs} VERBOSE=1",
+		"cd build && cmake --build . --target install --parallel {jobs} --verbose",
 
 		"mkdir -p {buildDir}/cycles/include",
 		"cd src && find . -name '*.h' | cpio -pdm {buildDir}/cycles/include",

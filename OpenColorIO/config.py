@@ -39,7 +39,7 @@
 			" -D OCIO_PYTHON_VERSION={pythonVersion}"
 			" ..",
 
-		"cd build && make clean && make VERBOSE=1 -j {jobs} && make install",
+		"cd build && cmake --build . --clean-first --target install --parallel {jobs} --verbose",
 
 		"mkdir -p {buildDir}/python",
 		"mv {buildDir}/lib*/python*/site-packages/PyOpenColorIO* {buildDir}/python",

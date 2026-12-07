@@ -17,13 +17,12 @@
 			" cmake"
 			" -D CMAKE_INSTALL_PREFIX={buildDir}"
 			" -D CMAKE_INSTALL_LIBDIR={buildDir}/lib"
-			" -D CMAKE_BUILD_TYPE=Release"
 			" -D BUILD_SHARED_LIBS=ON"
 			" -D YAML_CPP_BUILD_TOOLS=OFF"
 			" -D YAML_CPP_BUILD_TESTS=OFF"
 			" -D YAML_CPP_BUILD_CONTRIB=OFF"
 			" ..",
-		"cd build && make -j {jobs} && make install",
+		"cd build && cmake --build . --target install --parallel {jobs}",
 
 	],
 

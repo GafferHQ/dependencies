@@ -31,8 +31,7 @@
 			" ."
 		,
 
-		"make VERBOSE=1 -j {jobs}",
-		"make install",
+		"cmake --build . --target install --parallel {jobs} --verbose",
 
 	],
 
