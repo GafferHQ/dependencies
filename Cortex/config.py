@@ -2,7 +2,7 @@
 
 	"downloads" : [
 
-		"https://github.com/ImageEngine/cortex/archive/refs/tags/10.8.0.0a1.tar.gz"
+		"https://github.com/ImageEngine/cortex/archive/refs/tags/10.8.0.0a2.tar.gz"
 
 	],
 

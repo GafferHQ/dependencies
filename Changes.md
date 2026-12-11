@@ -2,7 +2,7 @@
 ------
 
 - Build : `CMAKE_BUILD_TYPE` now defaults to "Release" for all projects.
-- Cortex : Updated to version 10.8.0.0a1.
+- Cortex : Updated to version 10.8.0.0a2.
 - OpenImageIO : Updated to version 3.2.3.0.
 
 12.0.0a4 (relative to 12.0.0a3)
